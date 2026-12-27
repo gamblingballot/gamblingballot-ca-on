@@ -2,7 +2,7 @@
 
 78 online casinos and sportsbooks in Ontario's regulated market, from the iGaming Ontario list, rated by players. No affiliate links. 19+ only.
 
-**[Website](https://rankup-webdev.github.io/gamblingballot-ca-on/)** · **[Open the app](https://gamblingballot-ca-on.pages.dev/)** · [Alcohol and Gaming Commission of Ontario (AGCO) / iGaming Ontario](https://igamingontario.ca/en/player/regulated-igaming-market)
+**[Website](https://rankup-webdev.github.io/gamblingballot-ca-on/)** · **[Open the app](https://gamblingballot-ca-on.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Alcohol and Gaming Commission of Ontario (AGCO) / iGaming Ontario](https://igamingontario.ca/en/player/regulated-igaming-market)
 
 > Gambling is paid entertainment, and over time the operator wins. Set a limit first, never chase losses, never borrow to play. 19+ only. If gambling stops being fun, free and confidential help is available: [ConnexOntario](https://www.connexontario.ca/) (1-866-531-2600)
 
