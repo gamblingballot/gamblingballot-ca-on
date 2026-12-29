@@ -28,6 +28,12 @@ BetGuard is the province's central self-exclusion program for regulated online g
 
 ConnexOntario gives free, confidential information about gambling, mental health and addiction services on 1-866-531-2600.
 
+## 78 licensed brands in the registry
+
+888 Casino · 888 Sport · Amazon Slots · Bally Bet · Bet365 · Bet99 · Betano · Betinia · BetMGM Casino · BetMGM Sportsbook · BetNova · BetRivers · Betty · BetUnited · BetVictor · Betway · Bwin · Caesars · Captain Cooks Casino · Casino Classic · Casino Days · Casino Time · Comeon! · DAZN Bet · Delta Casino · DraftKings Casino · DraftKings Sportsbook · Fanatics Casino · FanDuel Casino · FanDuel Sportsbook · FireVegas · GeckoPlay · GGPoker · Golden Nugget Casino · Golden Tiger · Grand Mondial · Hard Rock Bet · High Flyer Casino · Hollywood Casino · Horseshoe Online Casino · Jackpot City · Knightslots · LeoVegas · Lucky Casino · Lucky Days · Luxury Casino · Miki · Monopoly · Mr.Vegas · Neo.bet · NorthStar Bets · PartyCasino · Partysports · Pinnacle · Play Fallsview · PlayOJO · PointsBet · Power Play · Royal Vegas · Ruby Fortune · SlotsMagic · Spin Away · Spin Casino · SpinGenie · Sports Interaction · Stardust Casino · STX · Swiper · TheScore Bet · TheScore Casino · Titan Play · TonyBet · ToonieBet · Toppz · Videoslots · Wheel of Fortune · Yukon Gold Casino · Zodiac Casino
+
+Source: Alcohol and Gaming Commission of Ontario (AGCO) / iGaming Ontario, checked on December 27, 2026. The order is alphabetical, and a place on the list is not a recommendation.
+
 ## How the player rating works
 
 The app deals the brands as a deck of cards and asks one question about each: would you recommend it? Swipe right for yes, left for no, and down if you have never played there. A brand you have not played with is left out of the count, so nobody has to guess. The website shows the current top ten, read live from the app.
